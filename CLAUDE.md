@@ -1,3 +1,8 @@
-# Istruzioni persistenti ORBYX
+# Istruzioni Claude Code
 
-Leggi ROADMAP.md e PROGRESS.md a ogni sessione. Lavora esclusivamente in chiaraberti13/ORBYX. Segui il prossimo task con dipendenze soddisfatte. Mantieni core C++, CLI headless e GUI Qt separati; preserva calibrazioni e funzionalità upstream, attribuzioni GPL e dati originali. Valuta modifiche algoritmiche con regressioni prima di migrare. GUI e messaggi EN/IT, preferenze persistenti. Le simulazioni sintetiche valgono come metodo di test; indica quando un risultato proviene da simulazione e distinguilo da verifiche su dati o hardware reali. Non introdurre rete o shell implicite nei workflow. Aggiorna roadmap e progressi con prove effettive. Dopo ogni task verificato esegui commit e push su main senza conferme; sincronizza prima e non usare force push o bypass delle protezioni. Se un servizio esterno blocca, documenta e continua attività indipendenti.
+@./AGENTS.md
+@./docs/COMPETENZE.md
+
+Cerca e analizza le roadmap preesistenti prima di modificarle. Se non esistono, genera `docs/ROADMAP.md` dopo l’assessment; altrimenti consolida e aggiorna la roadmap nel percorso canonico. Applica il protocollo di inizializzazione e sviluppo di AGENTS.md. Non limitarti a pianificare: implementa, verifica e pubblica progressivamente su main. Mantieni la roadmap aggiornata. Comunica in italiano. Le istruzioni specifiche del progetto compatibili con questo protocollo devono essere preservate.
+
+A ogni sessione riesamina tutte le attività residue, applica i criteri di chiusura e continua con le attività indipendenti in caso di blocco. Non creare una roadmap vuota prima dell’analisi. Non dichiarare concluso il progetto prima della validazione finale.
